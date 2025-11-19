@@ -1,4 +1,4 @@
-# Remix of E-commerce web application
+# Remix of E-commerce web applicatio
 
 *Automatically synced with your [v0.app](https://v0.app) deployments*
 
